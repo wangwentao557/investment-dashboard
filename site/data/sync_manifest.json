@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-10-17T13:05:17+00:00",
+  "synced_at": "2026-10-18T13:24:27+00:00",
   "files": [
     {
       "file": "cs_ai.csv",
@@ -14,7 +14,7 @@
     {
       "file": "div_lowvol.csv",
       "points": 2445,
-      "sha256": "0ee0789e3adc7e9064c5ef14e4bf302d99bf3a520dc548acbb7767bd938e1e22"
+      "sha256": "62c8e23379e7a4d8eab681b698f9921f2961e2be0447a8eacb90890a6e47b1e0"
     },
     {
       "file": "hk_internet.csv",
@@ -33,13 +33,13 @@
     },
     {
       "file": "ndx.csv",
-      "points": 145,
-      "sha256": "07ea5c1b7cb5b477327978cefc5fb8102864f2595aecefc4162bc9a52e90e4ed"
+      "points": 146,
+      "sha256": "ac09239aa8d21626cfa4b4b3858be441d756cd4de526fcb9e1f0ed4c4e50ced1"
     },
     {
       "file": "spx.csv",
       "points": 2534,
-      "sha256": "1001678b8d6ffa87c2c31be231c8a467fcc918f5e684d53baf19930d06cfc45a"
+      "sha256": "aa9f7b7103d9cbad28e2e178b183224535e179a8b48f608a7134a2500f64d409"
     }
   ],
   "schema_version": 2

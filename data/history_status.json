@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-10-17T21:03:45+08:00",
+  "run_at": "2026-10-18T21:23:19+08:00",
   "requested_window_years": 5,
   "extended_window_years": 10,
   "token_configured": true,
@@ -50,7 +50,7 @@
       "status": "ok",
       "points": 2534,
       "window_years": 10,
-      "existing_points_before": 2533
+      "existing_points_before": 2534
     }
   },
   "status": "complete_with_anomalies",
