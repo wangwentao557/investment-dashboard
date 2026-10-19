@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-10-18T21:23:19+08:00",
+  "run_at": "2026-10-20T00:33:07+08:00",
   "requested_window_years": 5,
   "extended_window_years": 10,
   "token_configured": true,
   "targets": {
     "div_lowvol": {
       "status": "ok",
-      "points": 2445,
+      "points": 2446,
       "window_years": 10,
       "existing_points_before": 2445
     },
     "hs300": {
       "status": "ok",
-      "points": 2445,
+      "points": 2446,
       "window_years": 10,
       "existing_points_before": 2445
     },
     "csi_a50": {
       "status": "ok",
-      "points": 673,
+      "points": 674,
       "window_years": 10,
       "existing_points_before": 673
     },
     "cs_ai": {
       "status": "ok",
-      "points": 2445,
+      "points": 2446,
       "window_years": 10,
       "existing_points_before": 2445
     },
@@ -36,7 +36,7 @@
     },
     "metals": {
       "status": "ok",
-      "points": 2445,
+      "points": 2446,
       "window_years": 10,
       "existing_points_before": 2445
     },
