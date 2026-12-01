@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-19T16:33:39+00:00",
+  "generated_at": "2026-12-02T00:00:00Z",
   "latest": {
     "_daily_fetch": {
       "attempted_at": "2026-10-20T00:33:39+08:00",
@@ -1476,154 +1476,120 @@
   },
   "portfolio": {
     "account_summary": {
-      "total_assets": 4116.11,
-      "today_pnl": -14.76,
-      "today_pnl_basis": "与上一条记录(2026-10-17)市值差 -14.76 − 当日净买入 0.00",
-      "net_inflow_today": 0.0,
-      "total_pnl": -61.18,
-      "cost_basis": 4177.29,
-      "nav_basis_dates": [
-        "2026-10-16",
-        "2026-10-19"
-      ],
+      "total_assets": 5117.19,
+      "total_pnl": -430.87,
+      "cost_basis": 5548.06,
+      "today_pnl": null,
+      "screenshot_reported_daily_pnl": 49.66,
+      "screenshot_reported_daily_pnl_label": "截图显示昨日收益",
+      "snapshot_date": "2026-12-01",
+      "external_cash": 3000,
+      "total_financial_assets": 8117.19,
+      "external_cash_note": "账户外现金；一部分应急、一部分可投资，具体分配未细分",
       "pending_buys": 0,
-      "note": "total_assets/today_pnl 由脚本按 shares×nav 自动计算；cost_basis 手工维护（总投入本金）"
+      "data_basis": "用户提供的最新持仓截图；不是实时估值",
+      "note": "holding_value 按截图快照维护；未提供真实份额，不按 shares×nav 自动重算。"
     },
     "holdings": [
       {
         "key": "spx",
         "name": "摩根标普500指数(QDII)C",
         "code": "019305",
-        "holding_value": 635.36,
+        "holding_value": 973.15,
         "valuation_target": "spx",
-        "shares": 376.041667,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.6896@2026-09-24)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
+        "value_basis": "user_snapshot"
       },
       {
         "key": "ndx",
-        "name": "建信纳斯达克100指数(QDII)C人民币",
+        "name": "建信纳斯达克100指数(QDII)人民币",
         "code": "012752",
-        "holding_value": 624.64,
+        "holding_value": 923.41,
         "valuation_target": "ndx",
-        "shares": 182.296804,
-        "shares_source": "推算：holding_value ÷ 单位净值(3.4265@2026-09-24)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
-      },
-      {
-        "key": "div_lowvol",
-        "name": "华泰柏瑞中证红利低波ETF联接C",
-        "code": "007467",
-        "holding_value": 609.43,
-        "valuation_target": "div_lowvol",
-        "shares": 384.886952,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.5834@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
+        "value_basis": "user_snapshot"
       },
       {
         "key": "metals",
         "name": "南方有色金属ETF联接C",
         "code": "004433",
-        "holding_value": 596.19,
+        "holding_value": 867.45,
         "valuation_target": "metals",
-        "shares": 398.299965,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.5216@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段",
-        "shares_history": [
-          {
-            "date": "2026-09-29",
-            "action": "buy",
-            "amount": 10,
-            "nav": 1.5427,
-            "shares_added": 6.482142
-          }
-        ]
+        "value_basis": "user_snapshot",
+        "contribution_status": "paused"
+      },
+      {
+        "key": "div_lowvol",
+        "name": "华泰柏瑞中证红利低波ETF联接C",
+        "code": "007467",
+        "holding_value": 699.51,
+        "valuation_target": "div_lowvol",
+        "value_basis": "user_snapshot"
       },
       {
         "key": "penghua_hongli",
         "name": "鹏华弘利混合C",
         "code": "001123",
-        "holding_value": 514.47,
+        "holding_value": 509.12,
         "valuation_target": null,
-        "shares": 279.512116,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.8406@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
+        "value_basis": "user_snapshot",
+        "classification_status": "lookthrough_required"
       },
       {
         "key": "cdb_7_10",
         "name": "广发中债7-10年国开债指数E",
         "code": "011062",
-        "holding_value": 301.19,
+        "holding_value": 333.28,
         "valuation_target": null,
-        "shares": 218.554532,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.3781@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
-      },
-      {
-        "key": "hk_internet",
-        "name": "富国中证港股通互联网ETF联接C",
-        "code": "014674",
-        "holding_value": 203.1,
-        "valuation_target": "hk_internet",
-        "shares": 334.155972,
-        "shares_source": "推算：holding_value ÷ 单位净值(0.6078@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
-      },
-      {
-        "key": "cs_ai",
-        "name": "中欧中证人工智能主题指数发起C",
-        "code": "023462",
-        "holding_value": 192.36,
-        "valuation_target": "cs_ai",
-        "shares": 108.445146,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.7738@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
-      },
-      {
-        "key": "growth",
-        "name": "广发成长甄选混合C",
-        "code": "026733",
-        "holding_value": 145.65,
-        "valuation_target": null,
-        "shares": 126.905986,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.1477@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
+        "value_basis": "user_snapshot"
       },
       {
         "key": "gold",
         "name": "国泰黄金ETF联接A",
         "code": "000218",
-        "holding_value": 144.57,
+        "holding_value": 200.58,
         "valuation_target": "gold",
-        "shares": 49.109645,
-        "shares_source": "推算：holding_value ÷ 单位净值(3.2506@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段",
-        "shares_history": [
-          {
-            "date": "2026-09-29",
-            "action": "buy",
-            "amount": 15,
-            "nav": 3.2364,
-            "shares_added": 4.634779
-          }
-        ]
+        "value_basis": "user_snapshot"
       },
       {
-        "key": "gold_equity",
-        "name": "华夏中证沪深黄金产业股票ETF发起式联接C",
-        "code": "021075",
-        "holding_value": 108.13,
-        "valuation_target": null,
-        "shares": 80.645883,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.3408@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
-      },
-      {
-        "key": "hs300",
-        "name": "汇添富沪深300基本面增强指数C",
-        "code": "010855",
-        "holding_value": 50.88,
-        "valuation_target": "hs300",
-        "shares": 67.867147,
-        "shares_source": "推算：holding_value ÷ 单位净值(0.7497@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
+        "key": "hk_internet",
+        "name": "富国中证港股通互联网ETF联接C",
+        "code": "014674",
+        "holding_value": 196.57,
+        "valuation_target": "hk_internet",
+        "value_basis": "user_snapshot"
       },
       {
         "key": "csi_a50",
         "name": "易方达中证A50ETF联接发起式C",
         "code": "021207",
-        "holding_value": 50.3,
+        "holding_value": 139.56,
         "valuation_target": "csi_a50",
-        "shares": 41.382147,
-        "shares_source": "推算：holding_value ÷ 单位净值(1.2155@2026-09-28)；如与基金App真实份额不符，请直接改 shares 并删除本字段"
+        "value_basis": "user_snapshot"
+      },
+      {
+        "key": "cs_ai",
+        "name": "中欧中证人工智能主题指数发起C",
+        "code": "023462",
+        "holding_value": 102.08,
+        "valuation_target": "cs_ai",
+        "value_basis": "user_snapshot"
+      },
+      {
+        "key": "cash_plus",
+        "name": "活期+",
+        "code": "CASH_PLUS",
+        "holding_value": 88.07,
+        "valuation_target": null,
+        "asset_type": "cash_management",
+        "nav_tracking": false,
+        "value_basis": "user_snapshot"
+      },
+      {
+        "key": "gold_equity",
+        "name": "华夏中证沪深港黄金产业股票ETF发起式联接C",
+        "code": "021075",
+        "holding_value": 84.41,
+        "valuation_target": null,
+        "value_basis": "user_snapshot"
       }
     ],
     "transactions": [
@@ -1650,7 +1616,13 @@
         "source_note": "按用户补仓记录入账10元；截至本次更新未找到可独立核验的2026-09-21正式单位净值，因此不编造净值或份额"
       }
     ],
-    "_schema_note": "shares 为份额（自动维护）；pending_buys 为待入账买单（净值确认后自动折算并移出）"
+    "_schema_note": "holding_value 为用户提供的持仓快照；只有录入真实份额后才启用 shares×nav 自动估值。活期+不参与基金净值抓取。",
+    "snapshot_meta": {
+      "date": "2026-12-01",
+      "source": "user_screenshot",
+      "fund_asset_total": 5117.19,
+      "holding_count": 12
+    }
   },
   "watchlist": {
     "meta": {
@@ -1709,8 +1681,8 @@
         "primary_metric": "dividend_spread",
         "frequency": "daily",
         "thresholds": {
-          "heavy_buy": 4.0,
-          "buy": 3.0,
+          "heavy_buy": 4,
+          "buy": 3,
           "stop_buy": 1.5
         }
       },
@@ -1851,9 +1823,9 @@
         "primary_metric": "pe_percentile",
         "frequency": "daily",
         "erp_thresholds": {
-          "buy": 2.0,
-          "hold_low": 0.0,
-          "stop_buy": 0.0
+          "buy": 2,
+          "hold_low": 0,
+          "stop_buy": 0
         }
       },
       {
@@ -1875,9 +1847,9 @@
         "valuation_direction": "higher_is_cheaper",
         "frequency": "daily",
         "erp_thresholds": {
-          "buy": 2.0,
-          "hold_low": 0.0,
-          "stop_buy": 0.0
+          "buy": 2,
+          "hold_low": 0,
+          "stop_buy": 0
         }
       }
     ],
