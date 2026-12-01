@@ -36,6 +36,7 @@ jobs:
           echo "Using target date: $TARGET_DATE"
       - name: Backfill 5y/10y valuation history
         run: python history_backfill.py --date "$TARGET_DATE" --years 5 --extend-years 10
+        continue-on-error: true # 历史回补额度不足时，不阻断独立的基金净值更新
       - name: Update today's data and run L2
         run: python dashboard_updater.py --date "$TARGET_DATE"
       - name: Data quality gate
