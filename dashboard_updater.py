@@ -437,7 +437,7 @@ def main(day):
         old["fetch_status"]="stale"
         old["failure_reason"]=gold.get("failure_reason","gold fetch failed")
         market["gold"]=old
-    funds={h["code"]:fund(h["code"],day) for h in portfolio["holdings"]}
+    funds={h["code"]:fund(h["code"],day) for h in portfolio["holdings"] if h.get("nav_tracking",True)}
     # 待入账买入：净值确认后自动折算份额（T日买入按T日净值），入账后从 pending 移除
     inflow_today=0.0
     for h in portfolio["holdings"]:
@@ -468,7 +468,7 @@ def main(day):
             "attempted_at":datetime.now(TZ).isoformat(timespec="seconds"),
             "requested_date":day,
             "data_basis_date":latest_actual_date,
-            "fund_codes_requested":[h["code"] for h in portfolio["holdings"]],
+            "fund_codes_requested":[h["code"] for h in portfolio["holdings"] if h.get("nav_tracking",True)],
             "fund_success_count":sum(1 for x in funds.values() if x.get("nav") is not None),
             "fund_total":len(funds),
             "lixinger_api_configured":bool(token())
@@ -525,8 +525,15 @@ def main(day):
         if x["valuation_target"]:by[x["valuation_target"]]=by.get(x["valuation_target"],0)+x["weight_pct"]
     _cb=portfolio.get("account_summary",{}).get("cost_basis")
     cost_basis=float(_cb) if _cb not in (None,"") else total
+    _old_summary=portfolio.get("account_summary",{})
+    _external_cash=float(_old_summary.get("external_cash",0) or 0)
     portfolio["account_summary"]={
         "total_assets":total,
+        "external_cash":round(_external_cash,2),
+        "total_financial_assets":round(total+_external_cash,2),
+        "snapshot_date":_old_summary.get("snapshot_date"),
+        "screenshot_reported_daily_pnl":_old_summary.get("screenshot_reported_daily_pnl"),
+        "screenshot_reported_daily_pnl_label":_old_summary.get("screenshot_reported_daily_pnl_label"),
         "today_pnl":round(today_pnl,2),
         "today_pnl_basis":_pnl_basis,
         "net_inflow_today":round(inflow_today,2),
@@ -534,7 +541,7 @@ def main(day):
         "cost_basis":round(cost_basis,2),
         "nav_basis_dates":sorted(nav_basis),
         "pending_buys":sum(len(h.get("pending_buys",[]) or []) for h in portfolio.get("holdings",[])),
-        "note":"total_assets/today_pnl 由脚本按 shares×nav 自动计算；cost_basis 手工维护（总投入本金）",
+        "note":"有真实份额时按 shares×nav 更新；无真实份额的持仓保留最近快照；账户外现金单独统计。",
     }
 
     ref=watch["allocation_framework"]["reference_pct"];rng=watch["allocation_framework"]["range_pct"]
