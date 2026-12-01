@@ -1,44 +1,32 @@
 {
-  "run_at": "2026-10-20T00:33:07+08:00",
+  "run_at": "2026-12-02T02:37:39+08:00",
   "requested_window_years": 5,
   "extended_window_years": 10,
   "token_configured": true,
   "targets": {
     "div_lowvol": {
-      "status": "ok",
-      "points": 2446,
-      "window_years": 10,
-      "existing_points_before": 2445
+      "status": "failed",
+      "error": "Lixinger HTTP 403: {\"code\":0,\"error\":{\"name\":\"ForbiddenError\",\"message\":\"Exceed maximum access time, please purchase Open API.\"}}"
     },
     "hs300": {
-      "status": "ok",
-      "points": 2446,
-      "window_years": 10,
-      "existing_points_before": 2445
+      "status": "failed",
+      "error": "Lixinger HTTP 403: {\"code\":0,\"error\":{\"name\":\"ForbiddenError\",\"message\":\"Exceed maximum access time, please purchase Open API.\"}}"
     },
     "csi_a50": {
-      "status": "ok",
-      "points": 674,
-      "window_years": 10,
-      "existing_points_before": 673
+      "status": "failed",
+      "error": "Lixinger HTTP 403: {\"code\":0,\"error\":{\"name\":\"ForbiddenError\",\"message\":\"Exceed maximum access time, please purchase Open API.\"}}"
     },
     "cs_ai": {
-      "status": "ok",
-      "points": 2446,
-      "window_years": 10,
-      "existing_points_before": 2445
+      "status": "failed",
+      "error": "Lixinger HTTP 403: {\"code\":0,\"error\":{\"name\":\"ForbiddenError\",\"message\":\"Exceed maximum access time, please purchase Open API.\"}}"
     },
     "hk_internet": {
-      "status": "ok",
-      "points": 1450,
-      "window_years": 10,
-      "existing_points_before": 1450
+      "status": "failed",
+      "error": "Lixinger HTTP 403: {\"code\":0,\"error\":{\"name\":\"ForbiddenError\",\"message\":\"Exceed maximum access time, please purchase Open API.\"}}"
     },
     "metals": {
-      "status": "ok",
-      "points": 2446,
-      "window_years": 10,
-      "existing_points_before": 2445
+      "status": "failed",
+      "error": "Lixinger HTTP 403: {\"code\":0,\"error\":{\"name\":\"ForbiddenError\",\"message\":\"Exceed maximum access time, please purchase Open API.\"}}"
     },
     "ndx": {
       "status": "restricted",
@@ -48,11 +36,11 @@
     },
     "spx": {
       "status": "ok",
-      "points": 2534,
+      "points": 2564,
       "window_years": 10,
       "existing_points_before": 2534
     }
   },
-  "status": "complete_with_anomalies",
-  "failed_targets": 0
+  "status": "failed",
+  "failed_targets": 6
 }

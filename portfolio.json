@@ -1,18 +1,19 @@
 {
   "account_summary": {
     "total_assets": 5117.19,
-    "total_pnl": -430.87,
-    "cost_basis": 5548.06,
-    "today_pnl": null,
+    "external_cash": 3000.0,
+    "total_financial_assets": 8117.19,
+    "snapshot_date": "2026-12-01",
     "screenshot_reported_daily_pnl": 49.66,
     "screenshot_reported_daily_pnl_label": "截图显示昨日收益",
-    "snapshot_date": "2026-12-01",
-    "external_cash": 3000,
-    "total_financial_assets": 8117.19,
-    "external_cash_note": "账户外现金；一部分应急、一部分可投资，具体分配未细分",
+    "today_pnl": 0.0,
+    "today_pnl_basis": "与上一条记录(2026-12-01)市值差 0.00 − 当日净买入 0.00",
+    "net_inflow_today": 0.0,
+    "total_pnl": -430.87,
+    "cost_basis": 5548.06,
+    "nav_basis_dates": [],
     "pending_buys": 0,
-    "data_basis": "用户提供的最新持仓截图；不是实时估值",
-    "note": "holding_value 按截图快照维护；未提供真实份额，不按 shares×nav 自动重算。"
+    "note": "有真实份额时按 shares×nav 更新；无真实份额的持仓保留最近快照；账户外现金单独统计。"
   },
   "holdings": [
     {
