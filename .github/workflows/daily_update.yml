@@ -1,5 +1,15 @@
 name: Daily investment dashboard update
 on:
+  push:
+    branches: [main]
+    paths:
+      - "dashboard_updater.py"
+      - "history_backfill.py"
+      - "lixinger_api.py"
+      - "valuation_engine.py"
+      - "watchlist.json"
+      - "portfolio.json"
+      - ".github/workflows/daily_update.yml"
   schedule:
     - cron: "30 9 * * *" # 17:30 Asia/Shanghai, every day
   workflow_dispatch:
