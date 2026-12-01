@@ -5,10 +5,10 @@ https://wangwentao557.github.io/investment-dashboard/
 
 ## 自动数据链
 
-每日 17:00（Asia/Shanghai）：
+每日 17:30（Asia/Shanghai）：
 
 1. 回补/校验 5 年估值历史；当 5 年数据稳定且可用时扩展至 10 年。
-2. 抓取 13 笔实际持仓的最新可用净值。
+2. 抓取 11 只基金的最新可用净值；另有1项现金管理资产不参与净值抓取。
 3. 抓取 9 个估值监控对象与宏观数据。
 4. 仅使用真实历史点进行正式 L2；每个非黄金目标至少 60 个点才计算。
 5. 生成 data/latest、data/history、data/l2_latest、data/history_status。
@@ -39,5 +39,5 @@ Settings → Secrets and variables → Actions → New repository secret
 
 ## 工作流
 
-- .github/workflows/daily_update.yml：每日 17:00
+- .github/workflows/daily_update.yml：每日 17:30
 - .github/workflows/backfill_history.yml：可手动回补历史
