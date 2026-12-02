@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:37:59+00:00",
+  "generated_at": "2026-12-02T07:05:42+00:00",
   "latest": {
     "_daily_fetch": {
-      "attempted_at": "2026-12-02T02:37:59+08:00",
+      "attempted_at": "2026-12-02T15:05:42+08:00",
       "requested_date": "2026-12-02",
       "data_basis_date": "2026-12-02",
       "fund_codes_requested": [
@@ -38,7 +38,7 @@
       },
       "gold": {
         "index_name": "黄金",
-        "gold_usd_oz": 3604.41,
+        "gold_usd_oz": 3605.6,
         "date": "2026-12-02",
         "source": "Sina hf_XAU (伦敦金现)",
         "source_url": "https://hq.sinajs.cn/list=hf_XAU",
@@ -117,7 +117,7 @@
       },
       "ndx": {
         "index_name": "纳斯达克100",
-        "pe": 26.96,
+        "pe": 27.05,
         "us10y": 4.947,
         "erp": -1.514,
         "date": "2026-12-02",
@@ -132,14 +132,14 @@
           "price": 29644.17,
           "source": "公开核验快照"
         },
-        "ndx_price": 27431.2749,
-        "ndx_price_time": "2026-12-02 02:37:45"
+        "ndx_price": 27523.7681,
+        "ndx_price_time": "2026-12-02 06:27:30"
       },
       "spx": {
         "index_name": "标普500",
-        "pe": 25.22,
-        "us10y": 5.056000232696533,
-        "erp": -1.09089317480597,
+        "pe": 25.24,
+        "us10y": 5.053999900817871,
+        "erp": -1.0920347661110563,
         "date": "2026-12-02",
         "source": "价格推算(锚点 2026-09-25 PE=26.4 @7743.41)",
         "fetch_status": "success_public_estimate",
@@ -154,8 +154,8 @@
           "price": 7743.41,
           "source": "Multpl public estimate / 新华社收盘"
         },
-        "spx_price": 7398.54,
-        "spx_price_time": "2026-12-02 02:37:44"
+        "spx_price": 7404.2002,
+        "spx_price_time": "2026-12-02 05:50:45"
       }
     },
     "funds": {
@@ -257,7 +257,7 @@
           "2026-11-30": 1.6053
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/019305.js?v=1796150269",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/019305.js?v=1796195131",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -359,7 +359,7 @@
           "2026-11-30": 3.0535
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/012752.js?v=1796150270",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/012752.js?v=1796195132",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -461,7 +461,7 @@
           "2026-12-01": 1.293
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/004433.js?v=1796150271",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/004433.js?v=1796195133",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -563,7 +563,7 @@
           "2026-12-01": 1.6556
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/007467.js?v=1796150273",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/007467.js?v=1796195134",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -665,7 +665,7 @@
           "2026-12-01": 1.8224
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/001123.js?v=1796150273",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/001123.js?v=1796195135",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -767,7 +767,7 @@
           "2026-12-01": 1.3883
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/011062.js?v=1796150275",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/011062.js?v=1796195136",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -869,7 +869,7 @@
           "2026-12-01": 2.8092
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/000218.js?v=1796150275",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/000218.js?v=1796195137",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -971,7 +971,7 @@
           "2026-12-01": 0.5255
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/014674.js?v=1796150276",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/014674.js?v=1796195139",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -1073,7 +1073,7 @@
           "2026-12-01": 1.1766
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/021207.js?v=1796150277",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/021207.js?v=1796195140",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -1175,7 +1175,7 @@
           "2026-12-01": 1.5041
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/023462.js?v=1796150277",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/023462.js?v=1796195141",
         "fetch_status": "success_actual",
         "estimated": false
       },
@@ -1277,7 +1277,7 @@
           "2026-12-01": 1.1748
         },
         "source": "Eastmoney Data_netWorthTrend",
-        "source_url": "https://fund.eastmoney.com/pingzhongdata/021075.js?v=1796150278",
+        "source_url": "https://fund.eastmoney.com/pingzhongdata/021075.js?v=1796195141",
         "fetch_status": "success_actual",
         "estimated": false
       }
@@ -1816,25 +1816,25 @@
         "points": 148,
         "required_points": 60,
         "percentile": 37.16,
-        "sigma": -0.42,
-        "mean": 28.9578,
-        "stdev": 4.7119,
+        "sigma": -0.41,
+        "mean": 28.9584,
+        "stdev": 4.7116,
         "raw_percentile": 37.16,
-        "raw_value": 26.96,
+        "raw_value": 27.05,
         "valuation_direction": "lower_is_cheaper",
         "metric_column": "pe",
         "history_window": "5y primary; 10y extension if stable"
       },
       "spx": {
         "signal": "watch",
-        "points": 2524,
+        "points": 2525,
         "required_points": 60,
         "percentile": 97.5,
         "sigma": 1.56,
-        "mean": -1.0973,
-        "stdev": 1.4007,
-        "raw_percentile": 2.54,
-        "raw_value": -1.090893,
+        "mean": -1.0966,
+        "stdev": 1.4009,
+        "raw_percentile": 2.53,
+        "raw_value": -1.092035,
         "valuation_direction": "higher_is_cheaper",
         "metric_column": "erp",
         "history_window": "5y primary; 10y extension if stable"
@@ -1842,7 +1842,7 @@
     }
   },
   "history_status": {
-    "run_at": "2026-12-02T02:37:39+08:00",
+    "run_at": "2026-12-02T15:05:19+08:00",
     "requested_window_years": 5,
     "extended_window_years": 10,
     "token_configured": true,
@@ -1879,9 +1879,9 @@
       },
       "spx": {
         "status": "ok",
-        "points": 2564,
+        "points": 2566,
         "window_years": 10,
-        "existing_points_before": 2534
+        "existing_points_before": 2565
       }
     },
     "status": "failed",
