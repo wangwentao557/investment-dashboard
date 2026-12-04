@@ -33,13 +33,13 @@
     },
     {
       "file": "ndx.csv",
-      "points": 149,
-      "sha256": "a6e2880f9ffa3df9e1ca0c91ad04f823d9c2815428e6ca9c2ec5e0fdc90e5427"
+      "points": 150,
+      "sha256": "aff1f3ebcda6ca0f3ae1785f96bbfc09e03ff12b4fc4bfc0a4cb3900b15656ef"
     },
     {
       "file": "spx.csv",
-      "points": 2567,
-      "sha256": "e030050ed5bc561c38e3a9a6f0e82497250a0253ac614fc082399119027430f7"
+      "points": 2568,
+      "sha256": "500c85025a2ab09981f006fd5c404d73da32f315f6be4e88fd777be36d26e34e"
     }
   ]
 }
