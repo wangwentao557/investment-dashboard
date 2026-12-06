@@ -1,7 +1,7 @@
 {
   "_daily_fetch": {
-    "attempted_at": "2026-12-06T02:15:35+08:00",
-    "requested_date": "2026-12-06",
+    "attempted_at": "2026-12-07T02:01:56+08:00",
+    "requested_date": "2026-12-07",
     "data_basis_date": "2026-12-05",
     "fund_codes_requested": [
       "019305",
@@ -117,7 +117,7 @@
       "pe": 26.43,
       "us10y": 4.947,
       "erp": -1.514,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "source": "价格推算(锚点 2026-09-18 PE=29.13 @29644.17)",
       "fetch_status": "success_public_estimate",
       "fetch_error": "Lixinger HTTP 403: {\"code\":0,\"error\":{\"name\":\"ForbiddenError\",\"message\":\"你不能够访问纳斯达克指数的信息。\"}}",
@@ -137,13 +137,13 @@
       "pe": 24.88,
       "us10y": 5.021999835968018,
       "erp": -1.0027072314664096,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "source": "价格推算(锚点 2026-09-25 PE=26.4 @7743.41)",
       "fetch_status": "success_public_estimate",
       "source_url": "https://www.multpl.com/s-p-500-pe-ratio/table/by-month",
       "estimated": true,
       "us10y_date": "2026-12-04",
-      "erp_date": "2026-12-06",
+      "erp_date": "2026-12-07",
       "estimate_method": "anchor_PE × (price_now / price_anchor)",
       "anchor": {
         "date": "2026-09-25",
@@ -254,7 +254,7 @@
         "2026-12-03": 1.617
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/019305.js?v=1796494524",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/019305.js?v=1796580107",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -356,7 +356,7 @@
         "2026-12-03": 3.1123
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/012752.js?v=1796494525",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/012752.js?v=1796580108",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -458,7 +458,7 @@
         "2026-12-04": 1.2422
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/004433.js?v=1796494526",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/004433.js?v=1796580109",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -560,7 +560,7 @@
         "2026-12-04": 1.6533
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/007467.js?v=1796494527",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/007467.js?v=1796580110",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -662,7 +662,7 @@
         "2026-12-04": 1.8188
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/001123.js?v=1796494529",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/001123.js?v=1796580111",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -764,7 +764,7 @@
         "2026-12-04": 1.3884
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/011062.js?v=1796494530",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/011062.js?v=1796580112",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -866,7 +866,7 @@
         "2026-12-04": 2.8214
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/000218.js?v=1796494531",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/000218.js?v=1796580112",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -968,7 +968,7 @@
         "2026-12-04": 0.5047
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/014674.js?v=1796494532",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/014674.js?v=1796580113",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -1070,7 +1070,7 @@
         "2026-12-04": 1.1563
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/021207.js?v=1796494533",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/021207.js?v=1796580114",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -1172,7 +1172,7 @@
         "2026-12-04": 1.4597
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/023462.js?v=1796494534",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/023462.js?v=1796580115",
       "fetch_status": "success_actual",
       "estimated": false
     },
@@ -1274,7 +1274,7 @@
         "2026-12-04": 1.1418
       },
       "source": "Eastmoney Data_netWorthTrend",
-      "source_url": "https://fund.eastmoney.com/pingzhongdata/021075.js?v=1796494534",
+      "source_url": "https://fund.eastmoney.com/pingzhongdata/021075.js?v=1796580115",
       "fetch_status": "success_actual",
       "estimated": false
     }
