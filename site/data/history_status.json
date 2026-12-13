@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-12T10:38:57+08:00",
+  "run_at": "2026-12-13T09:21:34+08:00",
   "requested_window_years": 5,
   "extended_window_years": 10,
   "token_configured": true,
@@ -36,9 +36,9 @@
     },
     "spx": {
       "status": "ok",
-      "points": 2575,
+      "points": 2576,
       "window_years": 10,
-      "existing_points_before": 2575
+      "existing_points_before": 2576
     }
   },
   "status": "failed",
