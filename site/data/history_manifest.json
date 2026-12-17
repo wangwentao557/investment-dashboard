@@ -34,12 +34,12 @@
     {
       "file": "ndx.csv",
       "points": 162,
-      "sha256": "bae55b74c9bdfc73c08081b0c18f4e65bb14aca6bd92176ae063a1634eed86e5"
+      "sha256": "d65d2f6a380b60ed330301634b1f628abfba1829272fbda345ecf1f916abdaa3"
     },
     {
       "file": "spx.csv",
       "points": 2581,
-      "sha256": "60cd9c11a65d69c054cdca52dba8d79ccc99403f5edab58686e1094cdcfa145d"
+      "sha256": "e32492623c61b02c7bf4e53014b7b02552c82274a1ed6decf39046672582d567"
     }
   ]
 }
