@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-20T15:21:27+00:00",
+  "synced_at": "2026-12-21T19:15:50+00:00",
   "files": [
     {
       "file": "cs_ai.csv",
@@ -33,13 +33,13 @@
     },
     {
       "file": "ndx.csv",
-      "points": 165,
-      "sha256": "415e7f5bc3b7f2fbe5160eab6461bfe77b314ac4be8ae9f5fce8af0852acfd10"
+      "points": 166,
+      "sha256": "1c730daa84d4f5fe28c66e13298fb154c8a170b97cfd8125c0c7d8c070124dd2"
     },
     {
       "file": "spx.csv",
-      "points": 2584,
-      "sha256": "4c7c731b920d30294770592de890bf20e2ae2f613981ab960fee882d5d3c79df"
+      "points": 2585,
+      "sha256": "3d35facdac8b565990ab0c774cd230dcdadecb3507cfffe86c1e23904bcb9a3b"
     }
   ],
   "schema_version": 2
